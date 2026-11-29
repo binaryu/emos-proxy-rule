@@ -1,4 +1,4 @@
-# Updated: 2026-11-29 07:28:32
+# Updated: 2026-11-30 07:49:46
 payload:
   - DOMAIN,a.aiaa.top
   - DOMAIN,clun.top
@@ -24,6 +24,7 @@ payload:
   - DOMAIN,emos.dirige.de5.net
   - DOMAIN,emos.e.265209.xyz
   - DOMAIN,emos.goldenarch.qzz.io
+  - DOMAIN,emos.jefft.me
   - DOMAIN,emos.liuer.linkpc.net
   - DOMAIN,emos.lyra.us.ci
   - DOMAIN,emos.mt6688999.dpdns.org
