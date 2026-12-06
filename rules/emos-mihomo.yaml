@@ -1,4 +1,4 @@
-# Updated: 2026-11-30 07:49:46
+# Updated: 2026-12-07 07:59:30
 payload:
   - DOMAIN,a.aiaa.top
   - DOMAIN,clun.top
@@ -23,6 +23,7 @@ payload:
   - DOMAIN,emos.cyclince.de
   - DOMAIN,emos.dirige.de5.net
   - DOMAIN,emos.e.265209.xyz
+  - DOMAIN,emos.fandai.de5.net
   - DOMAIN,emos.goldenarch.qzz.io
   - DOMAIN,emos.jefft.me
   - DOMAIN,emos.liuer.linkpc.net
@@ -31,7 +32,6 @@ payload:
   - DOMAIN,emos.saga8.dpdns.org
   - DOMAIN,emos.tpuqc.dpdns.org
   - DOMAIN,emos.wangjunqiang.indevs.in
-  - DOMAIN,emos.xerodragon.dpdns.org
   - DOMAIN,emos.xunye8.dpdns.org
   - DOMAIN,emos.zxcn.de
   - DOMAIN,fake.xx.kg
