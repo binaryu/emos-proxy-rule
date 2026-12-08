@@ -1,6 +1,6 @@
 # Name: emos-mihomo-direct
 # Author: binary
-# Updated: 2026-12-07 07:59:30
+# Updated: 2026-12-08 14:00:26
 # Format: Mihomo rules list
 
 DOMAIN,a.aiaa.top,DIRECT
@@ -22,6 +22,7 @@ DOMAIN,emos.211985.kdns.fr,DIRECT
 DOMAIN,emos.660990.xyz,DIRECT
 DOMAIN,emos.767873.xyz,DIRECT
 DOMAIN,emos.777666888.xyz,DIRECT
+DOMAIN,emos.clun.top,DIRECT
 DOMAIN,emos.cnmbyd.xyz,DIRECT
 DOMAIN,emos.cyclince.de,DIRECT
 DOMAIN,emos.dirige.de5.net,DIRECT
