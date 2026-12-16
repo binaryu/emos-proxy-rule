@@ -1,6 +1,6 @@
 # Name: emos-quantumultx
 # Author: binary
-# Updated: 2026-12-08 14:00:26
+# Updated: 2026-12-16 16:24:22
 # Format: Quantumult X rule list
 
 HOST,a.aiaa.top,DIRECT
@@ -18,7 +18,6 @@ HOST,emby.yangzi775.xyz,DIRECT
 HOST,emos.030666.xyz,DIRECT
 HOST,emos.137127.xyz,DIRECT
 HOST,emos.200038.xyz,DIRECT
-HOST,emos.211985.kdns.fr,DIRECT
 HOST,emos.660990.xyz,DIRECT
 HOST,emos.767873.xyz,DIRECT
 HOST,emos.777666888.xyz,DIRECT

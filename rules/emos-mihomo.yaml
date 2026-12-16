@@ -1,4 +1,4 @@
-# Updated: 2026-12-08 14:00:26
+# Updated: 2026-12-16 16:24:22
 payload:
   - DOMAIN,a.aiaa.top
   - DOMAIN,clun.top
@@ -15,7 +15,6 @@ payload:
   - DOMAIN,emos.030666.xyz
   - DOMAIN,emos.137127.xyz
   - DOMAIN,emos.200038.xyz
-  - DOMAIN,emos.211985.kdns.fr
   - DOMAIN,emos.660990.xyz
   - DOMAIN,emos.767873.xyz
   - DOMAIN,emos.777666888.xyz
