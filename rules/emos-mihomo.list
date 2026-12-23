@@ -1,9 +1,10 @@
 # Name: emos-mihomo-direct
 # Author: binary
-# Updated: 2026-12-16 16:24:22
+# Updated: 2026-12-24 06:41:38
 # Format: Mihomo rules list
 
 DOMAIN,a.aiaa.top,DIRECT
+DOMAIN,api.1e.lol,DIRECT
 DOMAIN,clun.top,DIRECT
 DOMAIN,dx.dirige.de5.net,DIRECT
 DOMAIN,emby-proxy-panel.jetchao2.kdns.fr,DIRECT
