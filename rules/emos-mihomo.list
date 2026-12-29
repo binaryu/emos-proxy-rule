@@ -1,6 +1,6 @@
 # Name: emos-mihomo-direct
 # Author: binary
-# Updated: 2026-12-24 06:41:38
+# Updated: 2026-12-29 09:36:27
 # Format: Mihomo rules list
 
 DOMAIN,a.aiaa.top,DIRECT
@@ -19,6 +19,7 @@ DOMAIN,emby.yangzi775.xyz,DIRECT
 DOMAIN,emos.030666.xyz,DIRECT
 DOMAIN,emos.137127.xyz,DIRECT
 DOMAIN,emos.200038.xyz,DIRECT
+DOMAIN,emos.211985.kdns.fr,DIRECT
 DOMAIN,emos.660990.xyz,DIRECT
 DOMAIN,emos.767873.xyz,DIRECT
 DOMAIN,emos.777666888.xyz,DIRECT
