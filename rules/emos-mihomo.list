@@ -1,6 +1,6 @@
 # Name: emos-mihomo-direct
 # Author: binary
-# Updated: 2026-12-30 07:15:55
+# Updated: 2027-01-01 07:17:07
 # Format: Mihomo rules list
 
 DOMAIN,a.aiaa.top,DIRECT
@@ -16,13 +16,13 @@ DOMAIN,emby.lukar.ccwu.cc,DIRECT
 DOMAIN,emby.lukar.dpdns.org,DIRECT
 DOMAIN,emby.smartstart.eu.org,DIRECT
 DOMAIN,emby.yangzi775.xyz,DIRECT
+DOMAIN,emos-linode-jp.emddns.me,DIRECT
 DOMAIN,emos.030666.xyz,DIRECT
 DOMAIN,emos.137127.xyz,DIRECT
 DOMAIN,emos.200038.xyz,DIRECT
 DOMAIN,emos.211985.kdns.fr,DIRECT
 DOMAIN,emos.660990.xyz,DIRECT
 DOMAIN,emos.767873.xyz,DIRECT
-DOMAIN,emos.777666888.xyz,DIRECT
 DOMAIN,emos.clun.top,DIRECT
 DOMAIN,emos.cnmbyd.xyz,DIRECT
 DOMAIN,emos.coconut.cv,DIRECT
@@ -35,6 +35,7 @@ DOMAIN,emos.jefft.me,DIRECT
 DOMAIN,emos.liuer.linkpc.net,DIRECT
 DOMAIN,emos.lyra.us.ci,DIRECT
 DOMAIN,emos.mt6688999.dpdns.org,DIRECT
+DOMAIN,emos.nmn.cc.cd,DIRECT
 DOMAIN,emos.saga8.dpdns.org,DIRECT
 DOMAIN,emos.tpuqc.dpdns.org,DIRECT
 DOMAIN,emos.wangjunqiang.indevs.in,DIRECT

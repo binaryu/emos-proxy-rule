@@ -1,6 +1,6 @@
 # Name: emos-quantumultx
 # Author: binary
-# Updated: 2026-12-30 07:15:55
+# Updated: 2027-01-01 07:17:07
 # Format: Quantumult X rule list
 
 HOST,a.aiaa.top,DIRECT
@@ -16,13 +16,13 @@ HOST,emby.lukar.ccwu.cc,DIRECT
 HOST,emby.lukar.dpdns.org,DIRECT
 HOST,emby.smartstart.eu.org,DIRECT
 HOST,emby.yangzi775.xyz,DIRECT
+HOST,emos-linode-jp.emddns.me,DIRECT
 HOST,emos.030666.xyz,DIRECT
 HOST,emos.137127.xyz,DIRECT
 HOST,emos.200038.xyz,DIRECT
 HOST,emos.211985.kdns.fr,DIRECT
 HOST,emos.660990.xyz,DIRECT
 HOST,emos.767873.xyz,DIRECT
-HOST,emos.777666888.xyz,DIRECT
 HOST,emos.clun.top,DIRECT
 HOST,emos.cnmbyd.xyz,DIRECT
 HOST,emos.coconut.cv,DIRECT
@@ -35,6 +35,7 @@ HOST,emos.jefft.me,DIRECT
 HOST,emos.liuer.linkpc.net,DIRECT
 HOST,emos.lyra.us.ci,DIRECT
 HOST,emos.mt6688999.dpdns.org,DIRECT
+HOST,emos.nmn.cc.cd,DIRECT
 HOST,emos.saga8.dpdns.org,DIRECT
 HOST,emos.tpuqc.dpdns.org,DIRECT
 HOST,emos.wangjunqiang.indevs.in,DIRECT
